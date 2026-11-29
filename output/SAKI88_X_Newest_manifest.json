@@ -15,9 +15,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 1,
+            "likeCount": 3,
             "dislikeCount": 0,
-            "heartCount": 1,
+            "heartCount": 2,
             "commentCount": 0
         },
         "meta": null,
@@ -56,7 +56,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 1,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -97,7 +97,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 1,
+            "likeCount": 2,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -138,7 +138,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 6,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -179,7 +179,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -220,7 +220,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -261,7 +261,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 0,
+            "likeCount": 1,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -302,7 +302,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 0,
+            "likeCount": 1,
             "dislikeCount": 0,
             "heartCount": 0,
             "commentCount": 0
@@ -343,7 +343,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 0,
+            "likeCount": 1,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -503,10 +503,10 @@
         "hash": "U4AmPKD$01D%57D%~p010LMx%g%2%M-VM|of",
         "width": 3864,
         "height": 1616,
-        "nsfwLevel": "X",
+        "nsfwLevel": "Mature",
         "type": "image",
         "nsfw": true,
-        "browsingLevel": 8,
+        "browsingLevel": 4,
         "createdAt": "2026-11-26T14:55:24.346Z",
         "postId": 32690193,
         "thumbnail": null,
@@ -2231,10 +2231,10 @@
         "hash": "U3AA5Z~W0000R.-VD*xu009ZNZMx00xu?bRj",
         "width": 4896,
         "height": 2048,
-        "nsfwLevel": "Mature",
+        "nsfwLevel": "X",
         "type": "image",
         "nsfw": true,
-        "browsingLevel": 4,
+        "browsingLevel": 8,
         "createdAt": "2026-11-26T03:00:57.409Z",
         "postId": 32679864,
         "thumbnail": null,
@@ -4997,9 +4997,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 9,
+            "likeCount": 10,
             "dislikeCount": 0,
-            "heartCount": 5,
+            "heartCount": 6,
             "commentCount": 0
         },
         "meta": null,
@@ -7616,7 +7616,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 11,
+            "likeCount": 12,
             "dislikeCount": 0,
             "heartCount": 4,
             "commentCount": 0
@@ -19094,7 +19094,7 @@
             "laughCount": 0,
             "likeCount": 10,
             "dislikeCount": 0,
-            "heartCount": 6,
+            "heartCount": 7,
             "commentCount": 0
         },
         "meta": null,
@@ -23406,7 +23406,7 @@
             "laughCount": 0,
             "likeCount": 11,
             "dislikeCount": 0,
-            "heartCount": 11,
+            "heartCount": 12,
             "commentCount": 0
         },
         "meta": null,
@@ -121248,7 +121248,7 @@
         "stats": {
             "cryCount": 10,
             "laughCount": 19,
-            "likeCount": 280,
+            "likeCount": 281,
             "dislikeCount": 0,
             "heartCount": 177,
             "commentCount": 0
