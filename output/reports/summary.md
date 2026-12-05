@@ -1,28 +1,21 @@
-# Civitai 同步报告 - 2026-12-04 00:00:35 UTC
+# Civitai 同步报告 - 2026-12-05 06:23:37 UTC
 
-- **新增图片**: 19 张
+- **新增图片**: 12 张
 - **删除图片**: 0 张
 
 ## 新增图片详情
-- ID: 151019244, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/784dbbfc-29f7-4c2b-9bf3-7da40e314f4e/original=true/784dbbfc-29f7-4c2b-9bf3-7da40e314f4e.jpeg
-- ID: 151036985, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/668474df-2572-4166-883d-3d420a07ca69/original=true/668474df-2572-4166-883d-3d420a07ca69.jpeg
-- ID: 151035002, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/502d80cc-f0dd-4ee8-94f9-3223ee25380e/original=true/502d80cc-f0dd-4ee8-94f9-3223ee25380e.jpeg
-- ID: 151041126, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/daf54505-8d56-48ed-8820-3b68ca95fcff/original=true/daf54505-8d56-48ed-8820-3b68ca95fcff.jpeg
-- ID: 151035833, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4e4b2cfa-ad35-491b-a840-847e4e7fa5e6/original=true/4e4b2cfa-ad35-491b-a840-847e4e7fa5e6.jpeg
-- ID: 151019225, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ba8a784b-7a22-4cb1-a298-981d0831894f/original=true/ba8a784b-7a22-4cb1-a298-981d0831894f.jpeg
-- ID: 151037433, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a1beba9c-9ceb-4e83-9ceb-17bed05d999d/original=true/a1beba9c-9ceb-4e83-9ceb-17bed05d999d.jpeg
-- ID: 151037024, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7b880eea-d210-49d1-a283-74d3df49a890/original=true/7b880eea-d210-49d1-a283-74d3df49a890.jpeg
-- ID: 151019391, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/776cc5fe-d160-4ca8-976b-de1130432ab8/original=true/776cc5fe-d160-4ca8-976b-de1130432ab8.jpeg
-- ID: 151019445, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/76461aba-e268-4d99-9e04-91daa9d969f4/original=true/76461aba-e268-4d99-9e04-91daa9d969f4.jpeg
-- ID: 151019134, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/67f1cc5d-372f-48fe-8388-5c10458e5d4d/original=true/67f1cc5d-372f-48fe-8388-5c10458e5d4d.jpeg
-- ID: 151034841, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a4f3bba2-e5f0-43ce-8546-39b4f9b87e7c/original=true/a4f3bba2-e5f0-43ce-8546-39b4f9b87e7c.jpeg
-- ID: 151019653, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/40f52f24-6bbb-4202-a6f0-e78528fd2f76/original=true/40f52f24-6bbb-4202-a6f0-e78528fd2f76.jpeg
-- ID: 151019164, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7527bd1f-74b4-49c4-a8d3-a4f3e57d80db/original=true/7527bd1f-74b4-49c4-a8d3-a4f3e57d80db.jpeg
-- ID: 151035118, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/692b3619-1f2a-4246-87ed-19d5d21766e6/original=true/692b3619-1f2a-4246-87ed-19d5d21766e6.jpeg
-- ID: 151040648, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/21ebbf55-5ed1-45e3-90bd-ff89b564508e/original=true/21ebbf55-5ed1-45e3-90bd-ff89b564508e.jpeg
-- ID: 151019530, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ce8450e6-6453-4b0d-b36f-6cd315a6db85/original=true/ce8450e6-6453-4b0d-b36f-6cd315a6db85.jpeg
-- ID: 151019327, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ebc0ffdd-204b-4a6e-8bf1-a7fbf3a34a79/original=true/ebc0ffdd-204b-4a6e-8bf1-a7fbf3a34a79.jpeg
-- ID: 151035374, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7eb479d3-cb58-4b35-b18c-b28aa16daab5/original=true/7eb479d3-cb58-4b35-b18c-b28aa16daab5.jpeg
+- ID: 151166276, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1b6888f5-8a00-4945-a4f7-1e6b3cb68e6d/original=true/1b6888f5-8a00-4945-a4f7-1e6b3cb68e6d.jpeg
+- ID: 151166343, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bf701a48-e8e2-4c63-95a5-d9b3f74d1439/original=true/bf701a48-e8e2-4c63-95a5-d9b3f74d1439.jpeg
+- ID: 151166331, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/6a35f665-fd7c-4f81-8dd9-024d0e939734/original=true/6a35f665-fd7c-4f81-8dd9-024d0e939734.jpeg
+- ID: 151166256, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/10f2e482-c4cf-4a7d-a59c-892ba59ce498/original=true/10f2e482-c4cf-4a7d-a59c-892ba59ce498.jpeg
+- ID: 151120479, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/32a70755-3520-4abe-9bec-244f1aa3171e/original=true/32a70755-3520-4abe-9bec-244f1aa3171e.jpeg
+- ID: 151166242, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/0b318d43-acd1-4353-8f39-cd37265ee5ed/original=true/0b318d43-acd1-4353-8f39-cd37265ee5ed.jpeg
+- ID: 151166254, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4728ad1a-5087-4796-b2df-69753b02a37d/original=true/4728ad1a-5087-4796-b2df-69753b02a37d.jpeg
+- ID: 151166247, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ee653c5c-96a6-40b4-9511-d4a0f1459da3/original=true/ee653c5c-96a6-40b4-9511-d4a0f1459da3.jpeg
+- ID: 151166294, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aa47d1a6-9669-484a-ba20-bd8715b2166b/original=true/aa47d1a6-9669-484a-ba20-bd8715b2166b.jpeg
+- ID: 151120043, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ab53377c-1455-4a10-a190-2a41cada5bf0/original=true/ab53377c-1455-4a10-a190-2a41cada5bf0.jpeg
+- ID: 151119965, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/97e600ff-4300-49a9-9395-de83f5433ff3/original=true/97e600ff-4300-49a9-9395-de83f5433ff3.jpeg
+- ID: 151120617, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ceb1fd5e-80ce-42ea-9148-7f6382c0b046/original=true/ceb1fd5e-80ce-42ea-9148-7f6382c0b046.jpeg
 
 ## 删除图片详情
 无
