@@ -15,7 +15,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 1,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -57,7 +57,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -99,7 +99,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -141,7 +141,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -828,7 +828,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 8,
+            "likeCount": 9,
             "dislikeCount": 0,
             "heartCount": 3,
             "commentCount": 0
@@ -1000,7 +1000,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 5,
+            "likeCount": 6,
             "dislikeCount": 0,
             "heartCount": 6,
             "commentCount": 0
@@ -1258,9 +1258,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
-            "heartCount": 3,
+            "heartCount": 4,
             "commentCount": 0
         },
         "meta": null,
@@ -20840,7 +20840,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 10,
+            "likeCount": 9,
             "dislikeCount": 0,
             "heartCount": 9,
             "commentCount": 0
@@ -23636,7 +23636,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 9,
+            "likeCount": 8,
             "dislikeCount": 0,
             "heartCount": 9,
             "commentCount": 0
@@ -25176,7 +25176,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 10,
+            "likeCount": 9,
             "dislikeCount": 0,
             "heartCount": 6,
             "commentCount": 0
@@ -201680,34 +201680,6 @@
             "cryCount": 0,
             "laughCount": 0,
             "likeCount": 8,
-            "dislikeCount": 0,
-            "heartCount": 6,
-            "commentCount": 0
-        },
-        "meta": null,
-        "username": "SAKI88",
-        "baseModel": "Illustrious",
-        "modelVersionIds": [
-            1828102
-        ]
-    },
-    "82625613": {
-        "id": 82625613,
-        "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4adfcfcb-ffc6-4a6e-8ce2-e265f32e83d2/original=true/4adfcfcb-ffc6-4a6e-8ce2-e265f32e83d2.jpeg",
-        "hash": "URJHjnD*Or~WpIR-.7M|D%xu%LM{xuIUnht7",
-        "width": 832,
-        "height": 1216,
-        "nsfwLevel": "X",
-        "type": "image",
-        "nsfw": true,
-        "browsingLevel": 8,
-        "createdAt": "2025-06-16T07:28:36.110Z",
-        "postId": 18352193,
-        "thumbnail": null,
-        "stats": {
-            "cryCount": 0,
-            "laughCount": 1,
-            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 6,
             "commentCount": 0
