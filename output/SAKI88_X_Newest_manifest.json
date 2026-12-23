@@ -15,9 +15,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
-            "heartCount": 2,
+            "heartCount": 3,
             "commentCount": 0
         },
         "meta": null,
@@ -57,7 +57,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -99,9 +99,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
-            "heartCount": 0,
+            "heartCount": 1,
             "commentCount": 0
         },
         "meta": null,
@@ -141,7 +141,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -225,7 +225,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -257,17 +257,17 @@
         "hash": "U8DSRI4.01~qp0NxaJ?H-;D*f5^*bcxuIot7",
         "width": 4896,
         "height": 2048,
-        "nsfwLevel": "X",
+        "nsfwLevel": "Mature",
         "type": "image",
         "nsfw": true,
-        "browsingLevel": 8,
+        "browsingLevel": 4,
         "createdAt": "2026-12-21T07:24:52.423Z",
         "postId": 33285386,
         "thumbnail": null,
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -309,9 +309,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 4,
             "dislikeCount": 0,
-            "heartCount": 1,
+            "heartCount": 2,
             "commentCount": 0
         },
         "meta": null,
@@ -351,7 +351,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -393,7 +393,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -433,9 +433,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
-            "heartCount": 2,
+            "heartCount": 3,
             "commentCount": 0
         },
         "meta": null,
@@ -473,7 +473,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -513,7 +513,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -553,7 +553,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -593,7 +593,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -633,7 +633,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 3,
+            "likeCount": 4,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -673,9 +673,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 5,
+            "likeCount": 7,
             "dislikeCount": 0,
-            "heartCount": 4,
+            "heartCount": 5,
             "commentCount": 0
         },
         "meta": null,
@@ -713,7 +713,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -748,14 +748,14 @@
         "nsfwLevel": "X",
         "type": "image",
         "nsfw": true,
-        "browsingLevel": 16,
+        "browsingLevel": 8,
         "createdAt": "2026-12-21T06:28:24.084Z",
         "postId": 33284502,
         "thumbnail": null,
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 1,
             "commentCount": 0
@@ -797,9 +797,9 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 18,
+            "likeCount": 22,
             "dislikeCount": 0,
-            "heartCount": 6,
+            "heartCount": 9,
             "commentCount": 1
         },
         "meta": null,
@@ -17158,7 +17158,7 @@
             "laughCount": 0,
             "likeCount": 6,
             "dislikeCount": 0,
-            "heartCount": 2,
+            "heartCount": 3,
             "commentCount": 0
         },
         "meta": null,
@@ -85709,7 +85709,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -85744,7 +85744,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 3,
             "commentCount": 0
@@ -85779,7 +85779,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 1,
+            "likeCount": 2,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -85814,7 +85814,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 2,
+            "likeCount": 3,
             "dislikeCount": 0,
             "heartCount": 2,
             "commentCount": 0
@@ -85849,7 +85849,7 @@
         "stats": {
             "cryCount": 0,
             "laughCount": 0,
-            "likeCount": 4,
+            "likeCount": 5,
             "dislikeCount": 0,
             "heartCount": 3,
             "commentCount": 0
@@ -89734,9 +89734,9 @@
         "stats": {
             "cryCount": 11,
             "laughCount": 17,
-            "likeCount": 387,
+            "likeCount": 388,
             "dislikeCount": 0,
-            "heartCount": 234,
+            "heartCount": 235,
             "commentCount": 1
         },
         "meta": null,
@@ -124250,7 +124250,7 @@
             "laughCount": 7,
             "likeCount": 68,
             "dislikeCount": 0,
-            "heartCount": 45,
+            "heartCount": 46,
             "commentCount": 0
         },
         "meta": null,
@@ -124488,7 +124488,7 @@
             "laughCount": 31,
             "likeCount": 408,
             "dislikeCount": 0,
-            "heartCount": 263,
+            "heartCount": 264,
             "commentCount": 2
         },
         "meta": null,
@@ -126328,9 +126328,9 @@
         "stats": {
             "cryCount": 44,
             "laughCount": 67,
-            "likeCount": 1012,
+            "likeCount": 1013,
             "dislikeCount": 0,
-            "heartCount": 678,
+            "heartCount": 680,
             "commentCount": 0
         },
         "meta": null,
@@ -129500,7 +129500,7 @@
         "stats": {
             "cryCount": 41,
             "laughCount": 78,
-            "likeCount": 1098,
+            "likeCount": 1099,
             "dislikeCount": 0,
             "heartCount": 547,
             "commentCount": 0
@@ -161277,7 +161277,7 @@
             "laughCount": 0,
             "likeCount": 16,
             "dislikeCount": 0,
-            "heartCount": 12,
+            "heartCount": 13,
             "commentCount": 0
         },
         "meta": null,
@@ -182280,7 +182280,7 @@
             "laughCount": 1,
             "likeCount": 14,
             "dislikeCount": 0,
-            "heartCount": 6,
+            "heartCount": 7,
             "commentCount": 0
         },
         "meta": null,
@@ -182444,7 +182444,7 @@
             "laughCount": 1,
             "likeCount": 14,
             "dislikeCount": 0,
-            "heartCount": 11,
+            "heartCount": 12,
             "commentCount": 0
         },
         "meta": null,
