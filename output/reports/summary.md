@@ -1,15 +1,15 @@
-# Civitai 同步报告 - 2026-12-27 04:39:49 UTC
+# Civitai 同步报告 - 2026-12-28 05:02:22 UTC
 
 - **新增图片**: 6 张
 - **删除图片**: 0 张
 
 ## 新增图片详情
-- ID: 153410735, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/168b35d0-b874-4e16-9851-728db7a2fd2e/original=true/168b35d0-b874-4e16-9851-728db7a2fd2e.jpeg
-- ID: 153410703, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/af966d13-83ad-4fd9-8e5c-7a64404708ba/original=true/af966d13-83ad-4fd9-8e5c-7a64404708ba.jpeg
-- ID: 153444263, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c9e33fb7-6e43-4276-8c54-a7b2ca3a7f2e/original=true/c9e33fb7-6e43-4276-8c54-a7b2ca3a7f2e.jpeg
-- ID: 153409501, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/58fd77f5-2c19-414d-ad69-b0671b74d390/original=true/58fd77f5-2c19-414d-ad69-b0671b74d390.jpeg
-- ID: 153444255, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d588c756-014a-4e46-8877-5809d4e6881e/original=true/d588c756-014a-4e46-8877-5809d4e6881e.jpeg
-- ID: 153444288, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a557d8a8-bb36-41c4-b87a-6e7827d5eb49/original=true/a557d8a8-bb36-41c4-b87a-6e7827d5eb49.jpeg
+- ID: 153551045, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/45795de0-d01a-474f-af55-3a008a9ead5d/original=true/45795de0-d01a-474f-af55-3a008a9ead5d.jpeg
+- ID: 153584262, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/68a1775d-b83e-4f63-9b9f-592f4daf7885/original=true/68a1775d-b83e-4f63-9b9f-592f4daf7885.jpeg
+- ID: 153584136, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/2e5c87c7-ce62-4e7c-bb35-dae46146b96f/original=true/2e5c87c7-ce62-4e7c-bb35-dae46146b96f.jpeg
+- ID: 153584879, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/43e78402-37ea-4fff-a801-6ce80f7a0513/original=true/43e78402-37ea-4fff-a801-6ce80f7a0513.jpeg
+- ID: 153551119, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7b656991-6f26-41b6-931d-64dab71f0057/original=true/7b656991-6f26-41b6-931d-64dab71f0057.jpeg
+- ID: 153551035, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b9fb984f-19c2-4e38-9c0f-e6af0e2706cb/original=true/b9fb984f-19c2-4e38-9c0f-e6af0e2706cb.jpeg
 
 ## 删除图片详情
 无
